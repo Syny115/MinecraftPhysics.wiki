@@ -17,6 +17,7 @@ Castlevania is a classic NES title where Simon Belmont, the vmpire killer, must 
 
 
 ***
+## Summary
 
 * General Analysis
 * Gameplay Analysis
