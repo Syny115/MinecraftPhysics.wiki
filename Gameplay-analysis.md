@@ -16,6 +16,10 @@ The character can walk either left or right with constant movement. By pressing 
 ### Crouching
 The player crouches, making their hitbox smaller and allowing them to use the whip lower down.
 
+### Jumping 
+The player can jump up to (?) tiles. They can jump while moving, but they'll lose all controll after leaving the ground. In other words, you maintain your horizontal velocity no matter what it was.
+> Frankly, this feels terrible, we will change this so that you can move mid-jump and add variable jump height.
+
 ### Attacking
 When the "b" button is pressed, Simon cracks is whip after a small delay. It extends horizontally (?? - ??) tiles (depending on the whip's level) and hits all enemies that come into contact with it. If an enemy does not die, it gets stunned for (??) seconds. The whip can be used while jumping and Crouching.
 > We plan on adding vertical attacks
