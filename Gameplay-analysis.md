@@ -1,5 +1,14 @@
-# Player
-## Verbs
+## Stats
+* Health
+* Boss Health
+* Hearts
+> basically ammo
+* Time
+> We'll probably do away with the time limit
+
+
+
+## Player
 ### Walking
 The character can walk either left or right with constant movement. By pressing Up/Down on the D-Pad, the player can go up/down stairs. Tis was probably implemented to avoid having to use slopes.
 > we plan on making movement more dynamic by adding, acceleration/deceleration. If we have time we could also add actual slopes for the stairs.
