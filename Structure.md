@@ -29,7 +29,7 @@ class Scene {
 }; 
 
 class Object {
-    `Texture2d sprite;
+    Texture2d sprite;
 };
  
 class Player {
