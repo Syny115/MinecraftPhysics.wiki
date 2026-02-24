@@ -1,6 +1,5 @@
 Welcome to the MinecraftPhysics wiki!
-```                                                                                                     
-                                                                                                      
+```                                                                                                      
           y   z     x       z     u                                                                   
      qyvp    u   w  a       w     e                                                                   
         s    p  u   q  r     0    f                 zz                                                
