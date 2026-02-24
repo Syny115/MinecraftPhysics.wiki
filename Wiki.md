@@ -1,9 +1,7 @@
 Welcome to the MinecraftPhysics wiki!
-```                                                                                                      
-          y   z     x       z     u                                                                   
-     qyvp    u   w  a       w     e                                                                   
-        s    p  u   q  r     0    f                 zz                                                
-          z                                  sg76YPWY4Y146cgkxy                                       
+```                                                                                                                                                                        
+                                                    zz                                                
+                                             sg76YPWY4Y146cgkxy                                       
                                        phbb0ab9ZZZYZ31YTSW4XWSPVX3w                                   
                                    ng0116a8425671VRVZZ34WSTa1LHMNIGXr                                 
                                  d1XX4653251XVU1680NTRYXUTMPOZXUNKKKPar                               
