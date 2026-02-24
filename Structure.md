@@ -22,7 +22,7 @@ class Scene {
         player.collisions
         
         for (loadEnemies)
-            `player.IsbeingHit(loadedEnemies[i].rec);
+            player.IsbeingHit(loadedEnemies[i].rec);
     }
     
     
