@@ -1,3 +1,4 @@
+```
 `Rectangle floor = {0, 0, 100, 50};`
 `Rectangle floorRecs[0] = floor;`
 
@@ -53,3 +54,4 @@
 
 
 `main`
+```
