@@ -1,5 +1,5 @@
 Welcome to the MinecraftPhysics wiki!
-                                                                                                      
+```                                                                                                     
                                                                                                       
           y   z     x       z     u                                                                   
      qyvp    u   w  a       w     e                                                                   
@@ -55,3 +55,4 @@ Welcome to the MinecraftPhysics wiki!
    rcYNLKLNLKNNPOOQPSQTUTRQOMMON7swaOPONLR9jee5ahgkdijfc798a1QHKSOOP0soaVGHDEFFGHHPSSTUWW1fw          
 THJKLJJKMNNNOPQQRSRRSTUUUTQNKLNMOfxo4ROQPNROQWTX14926b42USTKHKJKSRUbssb7KJHFFGHHIJMUVUUVVUUWX19ly     
 IJLMMMNOQRRRRQRSRRSVQTUUUTRPMMMNLZ  uaTSLKQPMHGIEHKOLHDEFIIHHGHNQTcu zgYGLJIHIJJLLMTVTUVWWWWWXXXZ239jz
+``` 
