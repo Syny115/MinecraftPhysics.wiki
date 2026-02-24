@@ -3,6 +3,7 @@
 * Boss Health
 * Hearts
 > basically ammo
+* Score
 * Time
 > We'll probably do away with the time limit
 
