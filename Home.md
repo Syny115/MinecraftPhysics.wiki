@@ -1,4 +1,4 @@
-Welcome to the MinecraftPhysics wiki!
+Welcome to the MinecraftPhysics' Castlevania!
 
 <img width="315" height="153" alt="imatge" src="https://github.com/user-attachments/assets/9e737d61-bd68-43c5-ba13-6ecb0723f9c4" />
 
