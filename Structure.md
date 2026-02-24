@@ -38,7 +38,7 @@ class Player {
     }
     void IsBEingHit(Rectangle EnemyRec) {
         if (CheckCollisionRecs(playerRec, EnemyRec)) {
-            GetHit();`
+            GetHit();
         }
     }
     void GetHit() {
