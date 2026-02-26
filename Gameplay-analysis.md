@@ -55,7 +55,7 @@ Just stands there, MENACINGLY! Also shoots two fireballs every (??) seconds.
 
 Pounces on player when they get (??) tiles away.
 
-`HP: 1 DMG: 2 PNT: 100`
+`HP: 1 DMG: 2 PNT: 200`
 
 
 Enemy stats taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
