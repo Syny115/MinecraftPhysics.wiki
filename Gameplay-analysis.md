@@ -29,6 +29,13 @@ When the "b" button is pressed, Simon cracks is whip after a small delay. It ext
 When attacking while pressing up on the D-Pad, Simon throws one of the many secondary weapons that can be found throughout the game. One used, they consume heart collectables.
 > Since we'll have vertical attacks as well, we will have to use a different button for the Alt-Attack
 
+### Hurt
+When touched by a hazard or an enemy, the player is knocked back 2 tiles and loses health.
+
+### Death
+When the player is hit by certain traps, falls under the screen or hits 0 health, the player dies, removing one life and starting them back to a checkpoint.
+> As we plan to have a continuous screen, there won't be a punishment for falling in most cases, apart from a small setback in progression.
+
 ## Objects
 ### Walls / Floor
 Prevent player going out of bounds and serve as platforms to walk upon. Can contain secrets, such as the mythical wall chicken. The player can go through them if approached from the bottom.
