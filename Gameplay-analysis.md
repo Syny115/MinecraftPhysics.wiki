@@ -33,10 +33,12 @@ When attacking while pressing up on the D-Pad, Simon throws one of the many seco
 
 ### Zombies
 Can spawn on certain areas of map. Spawn on the edge of the screen and move with constant speed to the other side.
+
 `HP: 1 DMG: 2 PNT: 100`
 
 ### Vampire bats
 Swoops to player's y level when they're (??) tiles away.
+
 `HP: 1 DMG: 2 PNT: 200`
 
 
