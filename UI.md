@@ -8,11 +8,10 @@ There's a score number, the time you have left to beat the area, your current le
 
 
 
-<img width="512" height="384" alt="Captura de pantalla 2026-02-26 141357" src="https://github.com/user-attachments/assets/7a199032-ae5e-465a-a0bb-54decff9154b" />
+<img width="960" height="540" alt="Captura de pantalla 2026-02-26 141357" src="https://github.com/user-attachments/assets/7a199032-ae5e-465a-a0bb-54decff9154b" />
 
-<img width="512" height="384" alt="Captura de pantalla 2026-02-26 141935" src="https://github.com/user-attachments/assets/da0c4838-bd59-4361-b172-b152073111d7" />
+<img width="960" height="540" alt="Captura de pantalla 2026-02-26 141935" src="https://github.com/user-attachments/assets/da0c4838-bd59-4361-b172-b152073111d7" />
 
-<img width="960" height="540" alt="Captura de pantalla 2026-02-26 141935" src="https://github.com/user-attachments/assets/a15d95a1-3502-4007-a21f-f5d8e893d4c7" />
 
 
 `also specify the ratio bewteen playable viewport and GUI`
