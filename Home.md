@@ -4,7 +4,7 @@ Welcome to the MinecraftPhysics' Castlevania!
 
 
 ***
-[text](url)
+[Site](url)
 ```
 Fernando Garcia - Syny115
 
