@@ -29,6 +29,22 @@ When the "b" button is pressed, Simon cracks is whip after a small delay. It ext
 When attacking while pressing up on the D-Pad, Simon throws one of the many secondary weapons that can be found throughout the game. One used, they consume heart collectables.
 > Since we'll have vertical attacks as well, we will have to use a different button for the Alt-Attack
 
+## Objects
+### Walls / Floor
+Prevent player going out of bounds and serve as platforms to walk upon. Can contain secrets, such as the mythical wall chicken. The player can go through them if approached from the bottom.
+
+### Destructable Objects
+Such as candles and torches can be destroyed by the player, dropping some loot.
+
+### Stairs
+Pressing Up or Down on the D-Pad, allows the player to go up or down the stairs.
+
+### Projectiles
+Enemies such as the Bone Pillar or the Mermen can shoot projectiles that travel horizontally with a constant speed and do varying amounts of damage.
+
+
+
+
 ## Monsters
 
 ### Zombies <img width="16" height="31" alt="imatge" src="https://github.com/user-attachments/assets/2bade58c-a847-415f-be28-0a06e346eeea" />
@@ -57,5 +73,13 @@ Pounces on player when they get (??) tiles away.
 
 `HP: 1 DMG: 2 PNT: 200`
 
+
+### Merman <img width="17" height="32" alt="imatge" src="https://github.com/user-attachments/assets/7f049842-cfac-4e27-bf42-1789c0c07934" />
+
+`HP: 1 DMG: 2/4 PNT: 300`
+
+## Vampire Bat <img width="48" height="22" alt="imatge" src="https://github.com/user-attachments/assets/b4ffeb2e-c642-4e34-8321-2a168d21bd6d" />
+
+`HP: 12 DMG: 2 PNT: 3000`
 
 Enemy stats taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
