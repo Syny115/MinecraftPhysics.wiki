@@ -49,7 +49,22 @@ Pressing Up or Down on the D-Pad, allows the player to go up or down the stairs.
 ### Projectiles
 Enemies such as the Bone Pillar or the Mermen can shoot projectiles that travel horizontally with a constant speed and do varying amounts of damage.
 
-
+### Loot
+* Small hearts <img width="8" height="8" alt="imatge" src="https://github.com/user-attachments/assets/ccb32c0e-43f5-4cc4-b22c-ce1c819cb295" />
+* Big hearts  <img width="12" height="10" alt="imatge" src="https://github.com/user-attachments/assets/c5a2f042-b7c3-4f67-aeb8-4a3212b48fb8" />
+* Sub-Weapons 
+* Morning Srar (Whip Upgrades)
+* Roast (heals player partially)
+* Money Bag
+* Rosary (destroys all enemies onscreen)
+* Invinciblity Potion
+* Spirit Ball (heals player fully)
+* 1-Up
+* Double Shot (Use Sub-Weapons twice)
+* Tripple Shot (Use Sub-Weapons thrice)
+* Crown
+* Treasure Chest
+* Moaui Head
 
 
 ## Monsters
