@@ -36,7 +36,7 @@ Can spawn on certain areas of map. Spawn on the edge of the screen and move with
 
 `HP: 1 DMG: 2 PNT: 100`
 
-### Vampire bats
+### Bats
 Swoops to player's y level when they're (??) tiles away.
 
 `HP: 1 DMG: 2 PNT: 200`
