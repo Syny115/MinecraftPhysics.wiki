@@ -1,0 +1,3 @@
+- Music: List each music track with a small description.
+- FX: List the game's effects and the events that fire them.
+- Individual links to all the files in WAV and OGG format.
