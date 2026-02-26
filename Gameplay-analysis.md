@@ -28,3 +28,13 @@ When the "b" button is pressed, Simon cracks is whip after a small delay. It ext
 ### Alt Attack
 When attacking while pressing up on the D-Pad, Simon throws one of the many secondary weapons that can be found throughout the game. One used, they consume heart collectables.
 > Since we'll have vertical attacks as well, we will have to use a different button for the Alt-Attack
+
+## Monsters
+
+### Zombies
+Can spawn on certain areas of map. Spawn on the edge of the screen and move with constant speed to the other side.
+HP: 1 DMG: 2 PNT: 200
+
+
+
+Enemy stats taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
