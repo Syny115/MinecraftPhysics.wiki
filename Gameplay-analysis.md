@@ -41,7 +41,7 @@ When the player is hit by certain traps, falls under the screen or hits 0 health
 Prevent player going out of bounds and serve as platforms to walk upon. Can contain secrets, such as the mythical wall chicken. The player can go through them if approached from the bottom.
 
 ### Destructable Objects
-Such as candles and torches can be destroyed by the player, dropping some loot.
+Such as candles and torches can be destroyed by the player, dropping some loot. This loot can be random, or object specific. When the player has a level 1 whip, the randomness is weighted toward giving you a whip level-up.
 
 ### Stairs
 Pressing Up or Down on the D-Pad, allows the player to go up or down the stairs.
