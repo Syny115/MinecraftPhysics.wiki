@@ -53,18 +53,18 @@ Enemies such as the Bone Pillar or the Mermen can shoot projectiles that travel 
 * Small hearts <img width="8" height="8" alt="imatge" src="https://github.com/user-attachments/assets/ccb32c0e-43f5-4cc4-b22c-ce1c819cb295" />
 * Big hearts  <img width="12" height="10" alt="imatge" src="https://github.com/user-attachments/assets/c5a2f042-b7c3-4f67-aeb8-4a3212b48fb8" />
 * Sub-Weapons 
-* Morning Srar (Whip Upgrades)
-* Roast (heals player partially)
-* Money Bag
-* Rosary (destroys all enemies onscreen)
-* Invinciblity Potion
-* Spirit Ball (heals player fully)
-* 1-Up
-* Double Shot (Use Sub-Weapons twice)
-* Tripple Shot (Use Sub-Weapons thrice)
-* Crown
-* Treasure Chest
-* Moaui Head
+* Morning Srar (Whip Upgrades) <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/31ffb1ae-8cdb-4899-8270-f56e84704888" />
+* Roast (heals player partially) <img width="16" height="13" alt="image" src="https://github.com/user-attachments/assets/e7f39c3e-b751-4b9b-9944-0fb25adc40c2" />
+* Money Bag <img width="14" height="15" alt="image" src="https://github.com/user-attachments/assets/0f0829dd-36fc-4f62-aabd-70f91cf4e697" />
+* Rosary (destroys all enemies onscreen) <img width="16" height="17" alt="image" src="https://github.com/user-attachments/assets/17efe7f8-94f9-4c79-ac62-39937232bbd4" />
+* Invinciblity Potion <img width="13" height="16" alt="image" src="https://github.com/user-attachments/assets/9ab11fd2-74a9-4a71-8802-a4a472a9d832" />
+* Spirit Ball (heals player fully) <img width="14" height="14" alt="image" src="https://github.com/user-attachments/assets/3bcb87d4-7508-4c03-aea0-fe2ff1d0992d" />
+* 1-Up <img width="16" height="11" alt="image" src="https://github.com/user-attachments/assets/b241274b-e2c8-4a27-a402-f4dd88b88dfc" />
+* Double Shot (Use Sub-Weapons twice) <img width="14" height="14" alt="image" src="https://github.com/user-attachments/assets/3eac339c-e9d8-4c18-9427-1f13f412efe8" />
+* Tripple Shot (Use Sub-Weapons thrice) <img width="13" height="14" alt="image" src="https://github.com/user-attachments/assets/a290591e-2404-4493-aed3-2f9929ed4a4d" />
+* Crown <img width="15" height="16" alt="image" src="https://github.com/user-attachments/assets/c613ca88-bc32-4e04-a993-d05ca5d9e000" />
+* Treasure Chest <img width="15" height="11" alt="image" src="https://github.com/user-attachments/assets/c8b5fd84-557c-42b4-b742-29f83d432077" />
+* Moaui Head <img width="8" height="16" alt="image" src="https://github.com/user-attachments/assets/ae13abcf-e1bb-480e-b0ad-12241933cae7" />
 
 
 ## Monsters
