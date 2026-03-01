@@ -11,18 +11,18 @@
 
 ## Player
 ### Walking `Left and Right on the D-Pad`
-The character can walk either left or right with constant movement. By pressing Up/Down on the D-Pad, the player can go up/down stairs. Tis was probably implemented to avoid having to use slopes.
+The character can walk either left or right with constant movement of 3 tiles per second. By pressing Up/Down on the D-Pad, the player can go up/down stairs. It was probably implemented to avoid having to use slopes.
 > we plan on making movement more dynamic by adding, acceleration/deceleration. If we have time we could also add actual slopes for the stairs.
 
 ### Crouching `Down on the D-Pad`
 The player crouches, making their hitbox smaller and allowing them to use the whip lower down.
 
 ### Jumping `A button`
-The player can jump up to (?) tiles. They can jump while moving, but they'll lose all controll after leaving the ground. In other words, you maintain your horizontal velocity no matter what it was.
+The player can jump up to 2 tiles and 4 pixels off the ground. They can jump while moving, but they'll lose all control after leaving the ground. In other words, you maintain your horizontal velocity no matter what it was.
 > Frankly, this feels terrible, we will change this so that you can move mid-jump and add variable jump height.
 
 ### Attacking `B button`
-When the "b" button is pressed, Simon cracks is whip after a small delay. It extends horizontally (?? - ??) tiles (depending on the whip's level) and hits all enemies that come into contact with it. If an enemy does not die, it gets stunned for (??) seconds. The whip can be used while jumping and Crouching.
+When the "b" button is pressed, Simon cracks is whip after a small delay. It extends horizontally 2 tiles on level 1 and 2, and 3 tiles on level three. It hits all enemies that come into contact with it. It deals 1 damage on level 1, 2 on level two and three. If an enemy does not die, it gets stunned for (??) seconds. The whip can be used while jumping and Crouching.
 > We plan on adding vertical attacks
 
 ### Alt Attack `B button + Up on the D-Pad`
@@ -68,9 +68,31 @@ Enemies such as the Bone Pillar or the Mermen can shoot projectiles that travel 
 
 
 ## Sub-Weapons
-### Axe
-The player throws an axe in a parabolic trajectory.
-`COST: 1 DMG: ?`
+### Axe <img width="16" height="14" alt="image" src="https://github.com/user-attachments/assets/16941de7-5bd9-42a7-b37f-8f1e91f5d1be" />
+The player throws an axe in a parabolic trajectory. It goes up to 6 tiles horizontally in front of the player when it reaches the player's y level. It's max height is about 3 tiles above the player.
+
+`COST: 1 DMG: 2` 
+
+### Cross <img width="15" height="14" alt="image" src="https://github.com/user-attachments/assets/513b80fd-2c6b-4c53-a338-b5c9511ba6db" />
+Throws a cross that goes 9 tiles horizontally in front of the player before coming back like a boomerang. It either hits the player and stops, or it'll go off screen.
+
+`COST: 1 DMG: 2` 
+
+### Holy Water <img width="13" height="17" alt="image" src="https://github.com/user-attachments/assets/01c0d1a3-533a-4080-88ae-1b2446823412" />
+Is thrown 2 tiles in front of the player. once it hits the ground it creates a fire that can hit multiple times.
+
+`COST: 1 BASE DMG: 1` 
+
+### Dagger <img width="16" height="17" alt="image" src="https://github.com/user-attachments/assets/b52f91fd-08f1-46ef-9347-227834cc103c" />
+Dagger is thrown horizontally in a constant speed.
+
+`COST: 1 DMG: 1` 
+
+### Stop Watch <img width="16" height="17" alt="image" src="https://github.com/user-attachments/assets/0681d11b-f41f-4abb-b98a-1e4883c85756" />
+It stops time for 3.5 seconds
+
+`COST: 5 DMG: 0` 
+
 
 ## Monsters
 
@@ -83,27 +105,27 @@ Can spawn on certain areas of map. Spawn on the edge of the screen and move with
 
 
 ### Bats <img width="17" height="16" alt="imatge" src="https://github.com/user-attachments/assets/7b1df43d-07a3-4c89-840b-9495d16e02ac" />
-Swoops to player's y level when they're (??) tiles away. 
+Swoops to player's y level when they're 3 tiles away. 
 
 `HP: 1 DMG: 2 PNT: 200`
 
 
 ### Bone Pillar <img width="16" height="32" alt="imatge" src="https://github.com/user-attachments/assets/f6cc05a4-e724-4e9a-818c-9f8292fddf13" />
-Just stands there, MENACINGLY! Also shoots two fireballs every (??) seconds.
+Just stands there, MENACINGLY! Also shoots two fireballs every 4 seconds.
 
 
 `HP: 6 DMG: 2 PNT: 400`
 
 ### Panther <img width="24" height="15" alt="imatge" src="https://github.com/user-attachments/assets/5392a84a-1a73-46d7-8381-fad30cd1d03e" />
 
-Pounces on player when they get (??) tiles away.
+Pounces on player when they get 3 tiles away.
 
 `HP: 1 DMG: 2 PNT: 200`
 
 
 ### Merman <img width="17" height="32" alt="imatge" src="https://github.com/user-attachments/assets/7f049842-cfac-4e27-bf42-1789c0c07934" />
 
-`HP: 1 DMG: 2/4 PNT: 300`
+`HP: 1 DMG: 2 PNT: 300`
 
 ## Vampire Bat <img width="48" height="22" alt="imatge" src="https://github.com/user-attachments/assets/b4ffeb2e-c642-4e34-8321-2a168d21bd6d" />
 
