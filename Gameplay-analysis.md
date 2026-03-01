@@ -83,7 +83,7 @@ Is thrown 2 tiles in front of the player. once it hits the ground it creates a f
 
 `COST: 1 BASE DMG: 1` 
 
-### Dagger <img width="16" height="17" alt="image" src="https://github.com/user-attachments/assets/b52f91fd-08f1-46ef-9347-227834cc103c" />
+### Dagger <img width="16" height="7" alt="image" src="https://github.com/user-attachments/assets/a88876eb-6405-4599-b456-ace68021971c" />
 Dagger is thrown horizontally in a constant speed.
 
 `COST: 1 DMG: 1` 
