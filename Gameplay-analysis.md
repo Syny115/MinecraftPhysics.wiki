@@ -64,8 +64,13 @@ Enemies such as the Bone Pillar or the Mermen can shoot projectiles that travel 
 * Tripple Shot (Use Sub-Weapons thrice) <img width="13" height="14" alt="image" src="https://github.com/user-attachments/assets/a290591e-2404-4493-aed3-2f9929ed4a4d" />
 * Crown <img width="15" height="16" alt="image" src="https://github.com/user-attachments/assets/c613ca88-bc32-4e04-a993-d05ca5d9e000" />
 * Treasure Chest <img width="15" height="11" alt="image" src="https://github.com/user-attachments/assets/c8b5fd84-557c-42b4-b742-29f83d432077" />
-* Moaui Head <img width="8" height="16" alt="image" src="https://github.com/user-attachments/assets/ae13abcf-e1bb-480e-b0ad-12241933cae7" />
+* Moai Head <img width="8" height="16" alt="image" src="https://github.com/user-attachments/assets/ae13abcf-e1bb-480e-b0ad-12241933cae7" />
 
+
+## Sub-Weapons
+### Axe
+The player throws an axe in a parabolic trajectory.
+`COST: 1 DMG: ?`
 
 ## Monsters
 
