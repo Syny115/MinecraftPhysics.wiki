@@ -114,7 +114,7 @@ Swoops to player's y level when they're 3 tiles away.
 Just stands there, MENACINGLY! Also shoots two fireballs every 4 seconds.
 
 
-`HP: 6 DMG: 2 PNT: 400`
+`HP: scales with whip (8/12) DMG: 2 PNT: 400`
 
 ### Panther <img width="24" height="15" alt="imatge" src="https://github.com/user-attachments/assets/5392a84a-1a73-46d7-8381-fad30cd1d03e" />
 
