@@ -131,4 +131,12 @@ Pounces on player when they get 3 tiles away.
 
 `HP: 12 DMG: 2 PNT: 3000`
 
-Enemy stats taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
+
+## Levels
+All levels are basically composed of a long horizontal room with platforms and stairs connecting them. Haards may include traps and enemies.
+
+### Level 1
+Beggins with a small stretch free of enemies so that you can learn the mechanics. It also includes some torches to 
+
+
+Enemy stats and loot taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
