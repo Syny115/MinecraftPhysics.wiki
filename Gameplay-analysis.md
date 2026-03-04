@@ -106,7 +106,7 @@ Can spawn on certain areas of map. Spawn on the edge of the screen and move with
 
 
 ### Bats <img width="17" height="16" alt="imatge" src="https://github.com/user-attachments/assets/7b1df43d-07a3-4c89-840b-9495d16e02ac" />
-Swoops to player's y level when they're 3 tiles away. They instead spawn outside of the screen and swoop in.
+Swoops to player's y level when they're 3 tiles away. They can also spawn outside of the screen and swoop in.
 
 `HP: 1 DMG: 2 PNT: 200`
 
