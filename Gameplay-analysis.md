@@ -95,6 +95,7 @@ It stops time for 3.5 seconds
 
 
 ## Monsters
+DISCLAIMER, THESE ARE ONLY FROM LEVEL 1!
 
 ### Zombies <img width="16" height="31" alt="imatge" src="https://github.com/user-attachments/assets/2bade58c-a847-415f-be28-0a06e346eeea" />
 Can spawn on certain areas of map. Spawn on the edge of the screen and move with constant speed to the other side.
@@ -105,7 +106,7 @@ Can spawn on certain areas of map. Spawn on the edge of the screen and move with
 
 
 ### Bats <img width="17" height="16" alt="imatge" src="https://github.com/user-attachments/assets/7b1df43d-07a3-4c89-840b-9495d16e02ac" />
-Swoops to player's y level when they're 3 tiles away. 
+Swoops to player's y level when they're 3 tiles away. They instead spawn outside of the screen and swoop in.
 
 `HP: 1 DMG: 2 PNT: 200`
 
