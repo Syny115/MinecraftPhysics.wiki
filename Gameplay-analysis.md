@@ -133,10 +133,25 @@ Pounces on player when they get 3 tiles away.
 
 
 ## Levels
-All levels are basically composed of a long horizontal room with platforms and stairs connecting them. Haards may include traps and enemies.
+All levels are basically composed of a long horizontal room with platforms and stairs connecting them. Hazards may include traps and enemies. Enemies progressively deal more damage to Belmont. In the Second to last levels, you can take only take three hits before you die, in contrast to the first and second levels, where you can take up to six!
 
 ### Level 1
-Beggins with a small stretch free of enemies so that you can learn the mechanics. It also includes some torches to 
+Begins with a small stretch free of enemies so that you can learn the mechanics. It also includes some torches to teach you the crucial looting mechanic. It continues with a fairly easy corridor with weak monsters. It then introduces the stairs. Fast forward a couple of rooms that introduce a couple of enemies, we have our first boss, the vampire bat. Before the boss arena we have a small room with some torches. These will invariably give you at least one whip level up and an axe sub-weapon.
 
+
+### Level 2
+Level two raises the difficulty a bit. It introduces the spear knight, the first enemy that cannot be killed in one hit (aside from the vampire bat). It then proceeds to spit on you and your whole family by introducing arguably the worst enemy in the game: The Medusa heads (which theoretically should be called Gorgon heads, since medusa is the name of the most famous Gorgon, it's like calling vampires Draculas! but I digress...) long story short they're infuriating to deal with when you can't control Simon's jump arcs. A couple rooms later, it introduces insta-kill spike traps that come down from the ceiling. The boss here is a Gorgon named Queen Medusa.
+
+### Level 3
+This level introduces blue skeletons and the Fleamen, they are tied with the Medusa Heads for most frustrating enemies. Later it introduces crows. It ends with a long corridor filled with crows and bone pillars, which is a gauntlet and a half. Finally, the bosses in this levels are two Mummies.
+
+### Level 4
+Level 4 plunges you underground to a sewer-like stage, where mermen attack you. In this level, every enemy hits you for 3 damage instead of 2, like the earlier levels. This is where the game starts getting really hard. Once you reach the surface, literal eagles start raining fleamen on you! You later arrive to some tunnels where bone dragons block your path. After that, you face "Frankenstein" (... I won't even say it) and Igor. Igor cannot die and has the movement of a fleaman added to that, the fact that it shoots fireballs at you make this fight hell. 
+
+### Level 5
+In this level all enemies deal 4, yes 4 damage. It also introduces the axe knights, who are tanky and throw boomeranging axes at you. It also introduces the red skeletons, which work like dry-bones in super Mario; if you kill them, they crumble into a pile of bones and come back a few seconds later. If you get through a hallway with 3 axe knights while medusa heads fly around you (which frankly should be outlawed by the Geneva conventions), you face Death itself.
+
+### Level 6
+I don't know! I haven't killed death yet! It's too hard!
 
 Enemy stats and loot taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
