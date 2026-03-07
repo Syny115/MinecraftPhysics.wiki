@@ -1,6 +1,6 @@
 https://www.slynyrd.com/blog/2022/3/19/pixelblog-37-classic-castlevania-study
 
-Sprite Sheets
+# Sprite Sheets
 
 ## SIMON BELMONT
 
