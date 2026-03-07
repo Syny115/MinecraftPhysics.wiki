@@ -28,3 +28,7 @@ Castlevania is a classic NES title where Simon Belmont, the vmpire killer, must 
 * [UI](https://github.com/Syny115/MinecraftPhysics/wiki/UI)
 * [Art](https://github.com/Syny115/MinecraftPhysics/wiki/ART)
 * [Sound](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+### Bibliography
+
+https://www.nesfiles.com/NES/Castlevania/
