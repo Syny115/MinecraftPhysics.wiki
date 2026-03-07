@@ -141,18 +141,22 @@ Begins with a small stretch free of enemies so that you can learn the mechanics.
 
 
 ### Level 2
-Level two raises the difficulty a bit. It introduces the spear knight, the first enemy that cannot be killed in one hit (aside from the vampire bat). It then proceeds to spit on you and your whole family by introducing arguably the worst enemy in the game: The Medusa heads (which theoretically should be called Gorgon heads, since medusa is the name of the most famous Gorgon, it's like calling vampires Draculas! but I digress...) long story short they're infuriating to deal with when you can't control Simon's jump arcs. A couple rooms later, it introduces insta-kill spike traps that come down from the ceiling. The boss here is a Gorgon named Queen Medusa.
+Level two raises the difficulty a bit. It introduces the spear knight, the first enemy that cannot be killed in one hit (aside from the vampire bat). It then proceeds to introduce arguably the most frustrating enemy in the game, the Medusa heads. A couple rooms later, it introduces insta-kill spike traps that come down from the ceiling. The boss here is a Gorgon named Queen Medusa.
 
 ### Level 3
-This level introduces blue skeletons and the Fleamen, they are tied with the Medusa Heads for most frustrating enemies. Later it introduces crows. It ends with a long corridor filled with crows and bone pillars, which is a gauntlet and a half. Finally, the bosses in this levels are two Mummies.
+This level introduces blue skeletons and the Fleamen, whose erratic movements are very difficult to deal with. Later it introduces crows. It ends with a long corridor filled with crows and bone pillars. Finally, the bosses in this level are two Mummies.
 
 ### Level 4
-Level 4 plunges you underground to a sewer-like stage, where mermen attack you. In this level, every enemy hits you for 3 damage instead of 2, like the earlier levels. This is where the game starts getting really hard. Once you reach the surface, literal eagles start raining fleamen on you! You later arrive to some tunnels where bone dragons block your path. After that, you face "Frankenstein" (... I won't even say it) and Igor. Igor cannot die and has the movement of a fleaman added to that, the fact that it shoots fireballs at you make this fight hell. 
+Level 4 plunges you underground to a sewer-like stage, where mermen attack you. In this level, every enemy hits you for 3 damage instead of 2, like the earlier levels. This is where the game starts getting really hard. Once you reach the surface, giant eagles start raining fleamen on you! You later arrive to some tunnels where bone dragons block your path. After that, you face Frankenstein and Igor. Igor cannot die and has the movement of a fleaman added to that, the fact that it shoots fireballs at you makes this fight the most difficult so far. 
 
 ### Level 5
-In this level all enemies deal 4, yes 4 damage. It also introduces the axe knights, who are tanky and throw boomeranging axes at you. It also introduces the red skeletons, which work like dry-bones in super Mario; if you kill them, they crumble into a pile of bones and come back a few seconds later. If you get through a hallway with 3 axe knights while medusa heads fly around you (which frankly should be outlawed by the Geneva conventions), you face Death itself.
+In this level all enemies deal 4. It also introduces the axe knights, who are tanky and throw boomeranging axes at you. It also introduces the red skeletons, which work like dry-bones in super Mario; if you kill them, they crumble into a pile of bones and come back a few seconds later. If you get through a hallway with 3 axe knights while medusa heads fly around you, you face Death itself. This boss was so hard, I had to use cheats to give me one health refill for every attempt. 
 
 ### Level 6
-I don't know! I haven't killed death yet! It's too hard!
+This is the final level, all enemies deal 4 damage here as well. The Level starts with a bridge filled with Vampire Bats (the boss from level 1). Then there is a stretch where you deal with blue skeletons and Giant Eagles who throw fleamen at you. After that, you face Dracula. This boss has two phases, both are very, very hard. At this point, without save states and health cheats, I wouldn't have been able to beat this level, at least not without months of attempts. 
+
+It is clear that the design sensibilities of the 80s was very different from our contemporary ones. Back then, games had to squeeze as much content as they could from very little storage, and on the consumer's side, games where very expensive, and they didn't want to buy games that could be beaten quickly.
+
+
 
 Enemy stats and loot taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
