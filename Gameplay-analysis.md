@@ -155,8 +155,10 @@ In this level all enemies deal 4. It also introduces the axe knights, who are ta
 ### Level 6
 This is the final level, all enemies deal 4 damage here as well. The Level starts with a bridge filled with Vampire Bats (the boss from level 1). Then there is a stretch where you deal with blue skeletons and Giant Eagles who throw fleamen at you. After that, you face Dracula. This boss has two phases, both are very, very hard. At this point, without save states and health cheats, I wouldn't have been able to beat this level, at least not without months of attempts. 
 
-It is clear that the design sensibilities of the 80s was very different from our contemporary ones. Back then, games had to squeeze as much content as they could from very little storage, and on the consumer's side, games where very expensive, and they didn't want to buy games that could be beaten quickly.
+> It is clear that the design sensibilities of the 80s was very different from our contemporary ones. Back then, games had to squeeze as much content as they could from very little storage, and on the consumer's side, games where very expensive, and they didn't want to buy games that could be beaten quickly.
 
+
+***
 
 
 Enemy stats and loot taken from [Castlevania Crypt](https://www.castlevaniacrypt.com/cv-enemies/)
