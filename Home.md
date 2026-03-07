@@ -33,6 +33,6 @@ Castlevania is a classic NES title where Simon Belmont, the vmpire killer, must 
 
 [Castlevania Crypt](https://www.castlevaniacrypt.com)
 
-[Slynyrd's Castlevania Studyhttps://www.slynyrd.com/blog/2022/3/19/pixelblog-37-classic-castlevania-study)
+[Slynyrd's Castlevania Study](https://www.slynyrd.com/blog/2022/3/19/pixelblog-37-classic-castlevania-study)
 
 [Nesfiles](https://www.nesfiles.com/NES/Castlevania/)
