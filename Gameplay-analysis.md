@@ -53,7 +53,7 @@ Enemies such as the Bone Pillar or the Mermen can shoot projectiles that travel 
 * Small hearts <img width="8" height="8" alt="imatge" src="https://github.com/user-attachments/assets/ccb32c0e-43f5-4cc4-b22c-ce1c819cb295" />
 * Big hearts  <img width="12" height="10" alt="imatge" src="https://github.com/user-attachments/assets/c5a2f042-b7c3-4f67-aeb8-4a3212b48fb8" />
 * Sub-Weapons 
-* Morning Srar (Whip Upgrades) <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/31ffb1ae-8cdb-4899-8270-f56e84704888" />
+* Morning Star (Whip Upgrades) <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/31ffb1ae-8cdb-4899-8270-f56e84704888" />
 * Roast (heals player partially) <img width="16" height="13" alt="image" src="https://github.com/user-attachments/assets/e7f39c3e-b751-4b9b-9944-0fb25adc40c2" />
 * Money Bag <img width="14" height="15" alt="image" src="https://github.com/user-attachments/assets/0f0829dd-36fc-4f62-aabd-70f91cf4e697" />
 * Rosary (destroys all enemies onscreen) <img width="16" height="17" alt="image" src="https://github.com/user-attachments/assets/17efe7f8-94f9-4c79-ac62-39937232bbd4" />
