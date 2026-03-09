@@ -1,4 +1,8 @@
 https://www.slynyrd.com/blog/2022/3/19/pixelblog-37-classic-castlevania-study
+EXPLAN WHAT'S HERE!
+and do: Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with
+concept art.
+
 
 # Sprite Sheets
 
