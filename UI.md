@@ -14,5 +14,11 @@ There's a score number, the time you have left to beat the area, your current le
 
 
 
-`also specify the ratio bewteen playable viewport and GUI`
+
+also specify the ratio bewteen playable viewport and GUI
+UI (15%):
+- Workflow of menus: intro, high scores, end game, etc.
+- HUD Analysis: each area of the in-game UI should be explained.
+- Sprite sheet of all the UI elements: typos, buttons, bars, icons, etc.
+
 
