@@ -9,6 +9,8 @@ concept art.
 ## SIMON BELMONT
 
 <img width="304" height="791" alt="image" src="https://github.com/user-attachments/assets/462568f9-8647-4f54-a4fb-31f14b367f58" />
+<img width="320" height="252" alt="imatge" src="https://github.com/user-attachments/assets/68912781-1ab7-4978-bd50-097260cf7311" />
+
 
 ## ENEMIES
 
