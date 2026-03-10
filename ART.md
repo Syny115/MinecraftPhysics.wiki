@@ -1,5 +1,10 @@
 # Concept and Box art
 
+<img width="550" height="309" alt="imatge" src="https://github.com/user-attachments/assets/60f02bdb-fe2c-4cb1-a4f0-4471fbb87c78" />
+<img width="480" height="356" alt="imatge" src="https://github.com/user-attachments/assets/0bef82e9-4e63-4cad-b6a7-6c78df7aaf03" />
+<img width="479" height="352" alt="imatge" src="https://github.com/user-attachments/assets/7ddff5e4-05ee-4ad3-8fda-48011b0cee5c" />
+<img width="478" height="344" alt="imatge" src="https://github.com/user-attachments/assets/9ac52a57-d7e4-4502-aed6-cf66cc5b1a7a" />
+<img width="490" height="349" alt="imatge" src="https://github.com/user-attachments/assets/026b0ee8-f083-48b6-974a-cc409a7dc3de" />
 
 # Animation
 According to [Slynyrd's Castlevania Study](https://www.slynyrd.com/blog/2022/3/19/pixelblog-37-classic-castlevania-study) the game's animation works as follows:
