@@ -1,7 +1,17 @@
-https://www.slynyrd.com/blog/2022/3/19/pixelblog-37-classic-castlevania-study
-EXPLAN WHAT'S HERE!
-and do: Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with
-concept art.
+# Concept and Box art
+
+
+# Animation
+According to [Slynyrd's Castlevania Study](https://www.slynyrd.com/blog/2022/3/19/pixelblog-37-classic-castlevania-study) the game's animation works as follows:
+
+<img width="512" height="512" alt="imatge" src="https://github.com/user-attachments/assets/671065a7-31ad-458e-8fef-c65dbe514f1a" />
+
+Simon's sprite can be divided into two parts, the torso and the legs. When walking, the animation plays in both halves. When attacking, only the torso animation is affected. Conversly, when crouching and going upstairs only the legs are affected. Finally, the jumping animation reuses the crouch on the second frame.
+The same animation is used for both the whips and the sub-weapons. The whip anticipation sprite changes when crouching, bunching up on the floor.
+
+# Mood
+This game attempts to create a spooky atmospheric castle, though it is very limited by its hardware. Both by the amount of colours it can use, the resolution, and having to reuse tiles for the background, which don't always look very appealing.
+That said, the spritework is very well made; all sprites are fairly recognisable despite their limitations.
 
 
 # Sprite Sheets
