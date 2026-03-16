@@ -15,7 +15,9 @@ The character can walk either left or right with a constant movement speed of 3 
 
 ### Crouching `Down on the D-Pad`
 The player crouches, making their hitbox smaller and allowing them to use the whip lower down. 
-### Jumping `A button`  The player can jump up to 2 tiles and 4 pixels off the ground. They can jump while moving, but they'll lose all control after leaving the ground. In other words, you maintain your horizontal velocity no matter what it was. 
+
+### Jumping `A button` 
+The player can jump up to 2 tiles and 4 pixels off the ground. They can jump while moving, but they'll lose all control after leaving the ground. In other words, you maintain your horizontal velocity no matter what it was. 
 > Frankly, this feels terrible; we will change this so that you can move mid-jump and add variable jump height. 
 
 ### Attacking `B button`  
