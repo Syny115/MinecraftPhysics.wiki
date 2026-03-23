@@ -1,37 +1,38 @@
-1. [Prologue](https://youtu.be/0UzoX51tyIQ)
+1. [Prologue](https://github.com/user-attachments/files/26180139/Prologue.wav)
 
-2. [Vampire-Killer](https://github.com/user-attachments/files/26180088/Vampire-Killer.wav)
+2. [Vampire Killer](https://github.com/user-attachments/files/26180088/Vampire-Killer.wav)
 
-3. [Stalker](https://www.youtube.com/watch?v=5IDb5_92BGE&t=76s)
+3. [Stalker](https://github.com/user-attachments/files/26180171/Stalker.wav)
 
-4. [Wicked Child](https://www.youtube.com/watch?v=5IDb5_92BGE&t=149s)
+4. [Wicked Child](https://github.com/user-attachments/files/26180242/Wicked-Child.wav)
 
-5. [Walking on the Edge](https://www.youtube.com/watch?v=5IDb5_92BGE&t=273s)
+5. [Walking On the Edge](https://github.com/user-attachments/files/26180286/Walking-On-the-Edge.wav)
 
-6. [Heart of Fire](https://www.youtube.com/watch?v=5IDb5_92BGE&t=359s)
+6. [Heart of Fire (in mp3 cuz .wav is too big and cuz .ogg is not supported, trust me i tried)](https://github.com/user-attachments/files/26180940/Heart.of.Fire.mp3)
 
-7. [Out of Time](https://www.youtube.com/watch?v=5IDb5_92BGE&t=485s)
 
-8. [Poison Mind](https://www.youtube.com/watch?v=5IDb5_92BGE&t=559s)
+7. [Out of Time](https://github.com/user-attachments/files/26180583/Out-of-Time.wav)
 
-9. [Player Miss](https://www.youtube.com/watch?v=5IDb5_92BGE&t=584s)
+8. [Poison Mind](https://github.com/user-attachments/files/26180647/Poison-Mind.wav)
 
-10. [Game Over](https://www.youtube.com/watch?v=5IDb5_92BGE&t=586s)
+9. [Player Miss](https://github.com/user-attachments/files/26180657/Player-Miss.wav)
 
-11. [Stage Clear](https://www.youtube.com/watch?v=5IDb5_92BGE&t=590s)
+10. [Game Over](https://github.com/user-attachments/files/26180755/Game.Over.wav)
 
-12. [Name Entry](https://www.youtube.com/watch?v=5IDb5_92BGE&t=595s)
+11. [Stage Clear](https://github.com/user-attachments/files/26180759/Stage.Clear.wav)
 
-13. [Nothing to Lose](https://www.youtube.com/watch?v=5IDb5_92BGE&t=624s)
+12. [Name Entry](https://github.com/user-attachments/files/26180777/Name.Entry.wav)
 
-14. [Black Knight](https://www.youtube.com/watch?v=5IDb5_92BGE&t=705s)
+13. [Nothing to Lose](https://github.com/user-attachments/files/26180892/Nothing.to.Lose.wav)
 
-15. [All Clear](https://www.youtube.com/watch?v=5IDb5_92BGE&t=749s)
+14. [Black Night](https://github.com/user-attachments/files/26180896/Black.Night.wav)
 
-16. [Voyager](https://www.youtube.com/watch?v=5IDb5_92BGE&t=753s)
+15. [All Clear](https://github.com/user-attachments/files/26180874/All.Clear.wav)
+
+16. [Voyager](https://github.com/user-attachments/files/26180915/Voyager.wav)
+
 
 
 - FX: List the game's effects and the events that fire them.
-- Individual links to all the files in WAV and OGG format.
 
 [Music links](https://archive.org/details/castleveines)
