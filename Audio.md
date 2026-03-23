@@ -1,6 +1,6 @@
 1. [Prologue](https://youtu.be/0UzoX51tyIQ)
 
-2. [Vampire Killer](https://www.youtube.com/watch?v=5IDb5_92BGE&t=6s)
+2. [Vampire-Killer](https://github.com/user-attachments/files/26180088/Vampire-Killer.wav)
 
 3. [Stalker](https://www.youtube.com/watch?v=5IDb5_92BGE&t=76s)
 
